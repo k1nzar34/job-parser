@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:28:19+00:00",
+ "updated": "2026-11-29T06:24:06+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
@@ -14,19 +14,19 @@
   "errors": [],
   "llm_key_set": true,
   "resume_set": true,
-  "scored": 9,
+  "scored": 3,
   "llm_failed": 0,
-  "sent": 1,
+  "sent": 0,
   "llm_errors": [],
   "llm_used": {
    "base_url": "https://api.proxyapi.ru/v1",
    "model": "deepseek/deepseek-v4-flash"
   },
-  "llm_avg_sec": 6.0,
+  "llm_avg_sec": 5.0,
   "llm_usage_sample": {
-   "prompt_tokens": 2270,
-   "completion_tokens": 2386,
-   "total_tokens": 4656,
+   "prompt_tokens": 2259,
+   "completion_tokens": 2161,
+   "total_tokens": 4420,
    "prompt_tokens_details": {
     "cached_tokens": 0,
     "cache_write_tokens": 0,
@@ -34,16 +34,64 @@
     "video_tokens": 0
    },
    "completion_tokens_details": {
-    "reasoning_tokens": 2250,
+    "reasoning_tokens": 2007,
     "image_tokens": 0,
     "audio_tokens": 0
    },
-   "cost_rub": 0.14084,
-   "cost": 0.14084
+   "cost_rub": 0.13162,
+   "cost": 0.13162
   },
   "left_for_next_run": 0
  },
  "vacancies": [
+  {
+   "id": "hirehi:309817",
+   "source": "hirehi",
+   "title": "Data QA Specialists (Multiple Languages) (Manual)",
+   "company": "Summa Linguae Technologies",
+   "salary": "",
+   "grade": "Senior",
+   "format": "удалёнка",
+   "city": "",
+   "score": 1,
+   "match": "удалёнка, ручное тестирование",
+   "gaps": "data QA, локализация, знание языков, senior грейд",
+   "url": "https://hirehi.ru/qa/data-qa-specialists-multiple-languages-manual-309817",
+   "published": null,
+   "found": "2026-11-29T06:24:06+00:00"
+  },
+  {
+   "id": "hirehi:309709",
+   "source": "hirehi",
+   "title": "QA Engineer (manual, business seller portal)",
+   "company": "Vinted",
+   "salary": "~ 402 580 ₽",
+   "grade": "senior",
+   "format": "гибрид",
+   "city": "Вильнюс",
+   "score": 3,
+   "match": "ручное тестирование, REST API, Postman, SQL, веб-приложения, опыт QA, автоматизация (pet-проект)",
+   "gaps": "опыт работы с партнёрами, обязательная автоматизация, senior грейд, релокация в Вильнюс",
+   "url": "https://hirehi.ru/qa/quality-assurance-engineer-business-seller-portal-manual-309709",
+   "published": null,
+   "found": "2026-11-29T06:24:06+00:00"
+  },
+  {
+   "id": "hirehi:309671",
+   "source": "hirehi",
+   "title": "systemingenieur test & integration kommunikationssysteme (manual)",
+   "company": "Bertrandt Group",
+   "salary": "не указана",
+   "grade": "Senior",
+   "format": "офис",
+   "city": "Берлин",
+   "score": 1,
+   "match": "system testing, integration testing, manual, Jenkins",
+   "gaps": "embedded Linux, aerospace/defence, German, senior, office Berlin",
+   "url": "https://hirehi.ru/qa/systemingenieur-test-integration-kommunikationssysteme-manual-309671",
+   "published": null,
+   "found": "2026-11-29T06:24:06+00:00"
+  },
   {
    "id": "habr:1000169258",
    "source": "Хабр Карьера",
@@ -15995,54 +16043,6 @@
    "url": "https://t.me/jobforqa/1617",
    "published": "2026-11-05T07:05:14+00:00",
    "found": "2026-11-05T10:31:18+00:00"
-  },
-  {
-   "id": "hirehi:211277",
-   "source": "hirehi",
-   "title": "Тестировщик ПО (manual) для оборудования",
-   "company": "Трактородеталь",
-   "salary": "",
-   "grade": "middle",
-   "format": "офис",
-   "city": "Санкт-Петербург",
-   "score": 2,
-   "match": "ручное тестирование, Linux, Git, тест-документация",
-   "gaps": "CAN, C++, Qt, встраиваемые системы, полевые испытания",
-   "url": "https://hirehi.ru/qa/testirovshchik-po-manual-dlia-oborudovaniia-211277",
-   "published": null,
-   "found": "2026-11-05T10:31:37+00:00"
-  },
-  {
-   "id": "hirehi:211130",
-   "source": "hirehi",
-   "title": "тестировщик (manual) веб-приложений в igaming",
-   "company": "RUBYCODE",
-   "salary": "~ 57 169 ₽",
-   "grade": "junior",
-   "format": "удалёнка",
-   "city": "",
-   "score": 3,
-   "match": "ручное тестирование, API, Postman, DevTools, SQL, удалёнка",
-   "gaps": "зарплата ниже 120к, junior, igaming, автотесты",
-   "url": "https://hirehi.ru/qa/testirovshchik-manual-veb-prilozhenii-v-igaming-211130",
-   "published": null,
-   "found": "2026-11-05T10:31:37+00:00"
-  },
-  {
-   "id": "hirehi:211094",
-   "source": "hirehi",
-   "title": "QA engineer (manual) in fintech",
-   "company": "Techno Diasoft",
-   "salary": "до 139 000 ₽",
-   "grade": "senior",
-   "format": "гибрид",
-   "city": "Москва",
-   "score": 5,
-   "match": "Manual QA, fintech, Jira, Confluence, Postman, Kibana, Jenkins, log analysis",
-   "gaps": "Senior level, LLM models, Gigachat, SoapUI, Insomnia",
-   "url": "https://hirehi.ru/qa/qa-engineer-manual-in-fintech-211094",
-   "published": null,
-   "found": "2026-11-05T10:31:37+00:00"
   }
  ]
 }
