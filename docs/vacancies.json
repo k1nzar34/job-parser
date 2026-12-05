@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:38:50+00:00",
+ "updated": "2026-12-05T20:04:32+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
@@ -14,19 +14,21 @@
   "errors": [],
   "llm_key_set": true,
   "resume_set": true,
-  "scored": 9,
-  "llm_failed": 0,
-  "sent": 2,
-  "llm_errors": [],
+  "scored": 5,
+  "llm_failed": 1,
+  "sent": 0,
+  "llm_errors": [
+   "пустой ответ: finish=length usage={'prompt_tokens': 2251, 'completion_tokens': 3000, 'total_tokens': 5251, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3270, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.16502, 'cost': 0.16502}"
+  ],
   "llm_used": {
    "base_url": "https://api.proxyapi.ru/v1",
    "model": "deepseek/deepseek-v4-flash"
   },
-  "llm_avg_sec": 10.0,
+  "llm_avg_sec": 11.0,
   "llm_usage_sample": {
-   "prompt_tokens": 1966,
-   "completion_tokens": 1688,
-   "total_tokens": 3654,
+   "prompt_tokens": 2251,
+   "completion_tokens": 3000,
+   "total_tokens": 5251,
    "prompt_tokens_details": {
     "cached_tokens": 0,
     "cache_write_tokens": 0,
@@ -34,16 +36,96 @@
     "video_tokens": 0
    },
    "completion_tokens_details": {
-    "reasoning_tokens": 1585,
+    "reasoning_tokens": 3270,
     "image_tokens": 0,
     "audio_tokens": 0
    },
-   "cost_rub": 0.10684,
-   "cost": 0.10684
+   "cost_rub": 0.16502,
+   "cost": 0.16502
   },
-  "left_for_next_run": 0
+  "left_for_next_run": 1
  },
  "vacancies": [
+  {
+   "id": "tg:qajoboffer/2292",
+   "source": "TG @qajoboffer",
+   "title": "Инженер тестирования",
+   "company": "CrowdTesting",
+   "salary": "от 80 до 100 тыс. рублей",
+   "grade": "Middle",
+   "format": "гибрид",
+   "city": "Санкт-Петербург",
+   "score": 2,
+   "match": "ручное тестирование, гибрид",
+   "gaps": "зарплата ниже 120 000, не удалёнка",
+   "url": "https://t.me/qajoboffer/2292",
+   "published": "2026-12-05T15:24:01+00:00",
+   "found": "2026-12-05T20:04:32+00:00"
+  },
+  {
+   "id": "tg:qajobsoffers/2084",
+   "source": "TG @qajobsoffers",
+   "title": "QA Engineer",
+   "company": "Starplay Games",
+   "salary": "",
+   "grade": "middle",
+   "format": "удалёнка",
+   "city": "",
+   "score": 5,
+   "match": "удалёнка, middle, QA Engineer",
+   "gaps": "нет описания стека и задач",
+   "url": "https://t.me/qajobsoffers/2084",
+   "published": "2026-12-05T15:12:01+00:00",
+   "found": "2026-12-05T20:04:32+00:00"
+  },
+  {
+   "id": "tg:jobsearchgod/1062",
+   "source": "TG @jobsearchgod",
+   "title": "QA Fullstack Java",
+   "company": "Centicore",
+   "salary": "от 250 000 до 320 000 руб/мес",
+   "grade": "неясно",
+   "format": "удалёнка",
+   "city": "",
+   "score": 1,
+   "match": "удалёнка, высокая зарплата, fullstack",
+   "gaps": "Java, автоматизация, несоответствие стеку",
+   "url": "https://t.me/jobsearchgod/1062",
+   "published": "2026-12-05T15:18:01+00:00",
+   "found": "2026-12-05T20:04:32+00:00"
+  },
+  {
+   "id": "hirehi:342591",
+   "source": "hirehi",
+   "title": "qa тестировщик (manual)",
+   "company": "",
+   "salary": "~27 500 ₽",
+   "grade": "Junior",
+   "format": "удалёнка",
+   "city": "",
+   "score": 2,
+   "match": "ручное тестирование, веб и мобильные интерфейсы, баг-трекинг",
+   "gaps": "",
+   "url": "https://hirehi.ru/qa/qa-testirovshchik-manual-342591",
+   "published": null,
+   "found": "2026-12-05T20:04:32+00:00"
+  },
+  {
+   "id": "hirehi:342477",
+   "source": "hirehi",
+   "title": "qa engineer (manual) in data storage systems",
+   "company": "YADRO",
+   "salary": "",
+   "grade": "senior",
+   "format": "офис",
+   "city": "Санкт-Петербург",
+   "score": 2,
+   "match": "manual QA, тест-кейсы, баги, Linux",
+   "gaps": "СХД, серверы, гипервизоры, системное администрирование, сети",
+   "url": "https://hirehi.ru/qa/qa-engineer-manual-in-data-storage-systems-342477",
+   "published": null,
+   "found": "2026-12-05T20:04:32+00:00"
+  },
   {
    "id": "tg:jobforqa/1682",
    "source": "TG @jobforqa",
@@ -15963,86 +16045,6 @@
    "url": "https://hh.ru/vacancy/139364564",
    "published": "2026-11-11T13:20:49.903000+03:00",
    "found": "2026-11-11T13:49:01+00:00"
-  },
-  {
-   "id": "hh:139358034",
-   "source": "hh.ru",
-   "title": "Junior QA Engineer",
-   "company": "ЭПАМ Системз",
-   "salary": "",
-   "grade": "Junior",
-   "format": "удалёнка",
-   "city": "",
-   "score": 7,
-   "match": "удалёнка, Junior QA, грейд подходит",
-   "gaps": "неизвестны стек и задачи, возможна автоматизация",
-   "url": "https://hh.ru/vacancy/139358034",
-   "published": "2026-11-11T11:45:11.572000+03:00",
-   "found": "2026-11-11T13:49:03+00:00"
-  },
-  {
-   "id": "hh:139375212",
-   "source": "hh.ru",
-   "title": "Инженер по тестированию программно-аппаратных комплексов",
-   "company": "Е-Цифра",
-   "salary": "120 000 – 160 000 RUR",
-   "grade": "неясно",
-   "format": "гибрид",
-   "city": "",
-   "score": 2,
-   "match": "зарплата, гибридный формат",
-   "gaps": "нет опыта с программно-аппаратными комплексами, встраиваемыми системами",
-   "url": "https://hh.ru/vacancy/139375212",
-   "published": "2026-11-11T15:52:45.271000+03:00",
-   "found": "2026-11-11T13:49:04+00:00"
-  },
-  {
-   "id": "hh:139355129",
-   "source": "hh.ru",
-   "title": "Инженер по ручному тестированию",
-   "company": "ГКУ Инфогород",
-   "salary": "",
-   "grade": "неясно",
-   "format": "гибрид",
-   "city": "",
-   "score": 8,
-   "match": "ручное тестирование, гибрид, подходящий грейд, зарплата не указана",
-   "gaps": "",
-   "url": "https://hh.ru/vacancy/139355129",
-   "published": "2026-11-11T11:01:48.867000+03:00",
-   "found": "2026-11-11T13:49:04+00:00"
-  },
-  {
-   "id": "tg:jobforqa/1633",
-   "source": "TG @jobforqa",
-   "title": "Геймдизайнер-тестировщик (Junior–Middle)",
-   "company": "GAMEATOM",
-   "salary": "",
-   "grade": "неясно",
-   "format": "удалёнка",
-   "city": "",
-   "score": 0,
-   "match": "удалёнка, полная занятость, Junior-Middle",
-   "gaps": "опыт в геймдеве и геймдизайне, не pure QA",
-   "url": "https://t.me/jobforqa/1633",
-   "published": "2026-11-11T05:25:08+00:00",
-   "found": "2026-11-11T13:49:06+00:00"
-  },
-  {
-   "id": "tg:jobforqa/1634",
-   "source": "TG @jobforqa",
-   "title": "Senior QA Full-stack",
-   "company": "Mayflower",
-   "salary": "",
-   "grade": "Senior",
-   "format": "офис",
-   "city": "Лимассол",
-   "score": 2,
-   "match": "",
-   "gaps": "Senior, офис на Кипре, full-stack, автоматизация",
-   "url": "https://t.me/jobforqa/1634",
-   "published": "2026-11-11T12:01:29+00:00",
-   "found": "2026-11-11T13:49:06+00:00"
   }
  ]
 }
