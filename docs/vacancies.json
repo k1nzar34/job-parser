@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-06T02:10:11+00:00",
+ "updated": "2026-12-06T11:33:37+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
-   "hh.ru": 100,
    "TG @jobforqa": 19,
    "TG @qajoboffer": 19,
    "TG @qajobsoffers": 20,
@@ -11,10 +10,12 @@
    "TG @remoteeverafter": 17,
    "hirehi": 102
   },
-  "errors": [],
+  "errors": [
+   "hh: 403 Client Error: Forbidden for url: https://hh.ru/search/vacancy?text=QA+OR+%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA+OR+%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B"
+  ],
   "llm_key_set": true,
   "resume_set": true,
-  "scored": 1,
+  "scored": 5,
   "llm_failed": 0,
   "sent": 0,
   "llm_errors": [],
@@ -22,11 +23,11 @@
    "base_url": "https://api.proxyapi.ru/v1",
    "model": "deepseek/deepseek-v4-flash"
   },
-  "llm_avg_sec": 4.7,
+  "llm_avg_sec": 10.4,
   "llm_usage_sample": {
-   "prompt_tokens": 2199,
-   "completion_tokens": 730,
-   "total_tokens": 2929,
+   "prompt_tokens": 2347,
+   "completion_tokens": 1493,
+   "total_tokens": 3840,
    "prompt_tokens_details": {
     "cached_tokens": 0,
     "cache_write_tokens": 0,
@@ -34,16 +35,96 @@
     "video_tokens": 0
    },
    "completion_tokens_details": {
-    "reasoning_tokens": 633,
+    "reasoning_tokens": 1387,
     "image_tokens": 0,
     "audio_tokens": 0
    },
-   "cost_rub": 0.07318,
-   "cost": 0.07318
+   "cost_rub": 0.10666,
+   "cost": 0.10666
   },
   "left_for_next_run": 0
  },
  "vacancies": [
+  {
+   "id": "hirehi:343472",
+   "source": "hirehi",
+   "title": "тестировщик (manual)",
+   "company": "Квантум Дев",
+   "salary": "не указана",
+   "grade": "middle",
+   "format": "удалёнка",
+   "city": "",
+   "score": 4,
+   "match": "веб, мобильное, API, Postman, SQL, e-commerce, удалёнка",
+   "gaps": "автоматизация Playwright обязательна, Codex/Claude Code",
+   "url": "https://hirehi.ru/qa/testirovshchik-manual-343472",
+   "published": null,
+   "found": "2026-12-06T11:33:37+00:00"
+  },
+  {
+   "id": "hirehi:343387",
+   "source": "hirehi",
+   "title": "software & firmware test engineer - robotic hands (manual)",
+   "company": "",
+   "salary": "",
+   "grade": "Middle",
+   "format": "офис",
+   "city": "Мюнхен",
+   "score": 1,
+   "match": "ручное тестирование, знание CI/CD",
+   "gaps": "робототехника, встраиваемые системы, C/C++, HIL, тестирование оборудования",
+   "url": "https://hirehi.ru/qa/software-firmware-test-engineer-robotic-hands-manual-343387",
+   "published": null,
+   "found": "2026-12-06T11:33:37+00:00"
+  },
+  {
+   "id": "hirehi:343189",
+   "source": "hirehi",
+   "title": "german games tester in liverpool (manual)",
+   "company": "Universally Speaking",
+   "salary": "не указана",
+   "grade": "Junior",
+   "format": "офис",
+   "city": "Ливерпуль",
+   "score": 1,
+   "match": "ручное тестирование, manual QA",
+   "gaps": "игровая индустрия, LQA, немецкий язык, офис, зарплата ниже 120 000",
+   "url": "https://hirehi.ru/qa/german-games-tester-in-liverpool-manual-343189",
+   "published": null,
+   "found": "2026-12-06T11:33:37+00:00"
+  },
+  {
+   "id": "hirehi:343187",
+   "source": "hirehi",
+   "title": "German Games Tester (manual)",
+   "company": "Universally Speaking",
+   "salary": "",
+   "grade": "Junior",
+   "format": "офис",
+   "city": "Мадрид",
+   "score": 1,
+   "match": "ручное тестирование, баг-трекинг, тест-кейсы, работа в команде",
+   "gaps": "офис в Мадриде, немецкий язык, опыт LQA, геймдев, право на работу в Испании",
+   "url": "https://hirehi.ru/qa/german-games-tester-in-madrid-manual-343187",
+   "published": null,
+   "found": "2026-12-06T11:33:37+00:00"
+  },
+  {
+   "id": "hirehi:343171",
+   "source": "hirehi",
+   "title": "quality assurance rater - spanish speakers (manual)",
+   "company": "TELUS Digital",
+   "salary": "не указана",
+   "grade": "Senior",
+   "format": "удалёнка",
+   "city": "",
+   "score": 2,
+   "match": "manual QA, удалёнка, без автоматизации",
+   "gaps": "требуется испанский, проживание в Испании, Senior, нет API/backend/e-commerce",
+   "url": "https://hirehi.ru/qa/quality-assurance-rater-spanish-speakers-manual-343171",
+   "published": null,
+   "found": "2026-12-06T11:33:37+00:00"
+  },
   {
    "id": "hirehi:342316",
    "source": "hirehi",
@@ -15963,86 +16044,6 @@
    "url": "https://hirehi.ru/qa/qa-engineer-manual-in-blockchain-227469",
    "published": null,
    "found": "2026-11-11T21:49:32+00:00"
-  },
-  {
-   "id": "hirehi:226960",
-   "source": "hirehi",
-   "title": "qa-специалист (manual) в финтех",
-   "company": "4А.Консалтинг",
-   "salary": "не указана",
-   "grade": "middle",
-   "format": "гибрид",
-   "city": "Москва",
-   "score": 9,
-   "match": "manual API интеграционное тестирование микросервисы очереди сообщений CI/CD мобильное тестирование",
-   "gaps": "",
-   "url": "https://hirehi.ru/qa/qa-spetsialist-manual-v-fintekh-226960",
-   "published": null,
-   "found": "2026-11-11T21:49:34+00:00"
-  },
-  {
-   "id": "hirehi:226282",
-   "source": "hirehi",
-   "title": "qa-тестировщик (manual) pos-систем",
-   "company": "metriX company",
-   "salary": "",
-   "grade": "Middle",
-   "format": "офис",
-   "city": "Алматы",
-   "score": 2,
-   "match": "ручное тестирование, REST API, SQL, Docker, Jira, тест-дизайн",
-   "gaps": "офис в Алматы, нет опыта POS-систем, зарплата ориентир ниже 120 000",
-   "url": "https://hirehi.ru/qa/qa-testirovshchik-manual-pos-sistem-226282",
-   "published": null,
-   "found": "2026-11-11T21:49:35+00:00"
-  },
-  {
-   "id": "habr:1000169813",
-   "source": "Хабр Карьера",
-   "title": "QA-тестировщик",
-   "company": "СПЕЦПО",
-   "salary": "от 120 000 до 160 000 ₽",
-   "grade": "Junior/Middle",
-   "format": "офис",
-   "city": "Санкт-Петербург",
-   "score": 2,
-   "match": "ручное тестирование, тест-кейсы, баг-репорты, регресс",
-   "gaps": "Windows, PowerShell, виртуалки, информационная безопасность, офис",
-   "url": "https://career.habr.com/vacancies/1000169813",
-   "published": "2026-11-11T15:54:54+03:00",
-   "found": "2026-11-11T13:49:00+00:00"
-  },
-  {
-   "id": "habr:1000169785",
-   "source": "Хабр Карьера",
-   "title": "Game QA Engineer (Unreal Engine)",
-   "company": "Леста Игры",
-   "salary": "от 85 000 до 180 000 ₽",
-   "grade": "неясно",
-   "format": "офис",
-   "city": "Минск",
-   "score": 2,
-   "match": "функциональное тестирование, тест-документация, анализ багов",
-   "gaps": "нет опыта в геймдеве, Unreal Engine, офис в Минске, зарплата ниже 120 000",
-   "url": "https://career.habr.com/vacancies/1000169785",
-   "published": "2026-11-11T12:01:49+03:00",
-   "found": "2026-11-11T13:49:00+00:00"
-  },
-  {
-   "id": "hh:139366315",
-   "source": "hh.ru",
-   "title": "QA-специалист/тестировщик, middle",
-   "company": "4А.Консалтинг",
-   "salary": "",
-   "grade": "Middle",
-   "format": "удалёнка",
-   "city": "",
-   "score": 8,
-   "match": "удалёнка, middle, QA-специалист",
-   "gaps": "",
-   "url": "https://hh.ru/vacancy/139366315",
-   "published": "2026-11-11T13:41:49.649000+03:00",
-   "found": "2026-11-11T13:49:00+00:00"
   }
  ]
 }
