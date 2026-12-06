@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:04:32+00:00",
+ "updated": "2026-12-06T02:10:11+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
@@ -14,21 +14,19 @@
   "errors": [],
   "llm_key_set": true,
   "resume_set": true,
-  "scored": 5,
-  "llm_failed": 1,
+  "scored": 1,
+  "llm_failed": 0,
   "sent": 0,
-  "llm_errors": [
-   "пустой ответ: finish=length usage={'prompt_tokens': 2251, 'completion_tokens': 3000, 'total_tokens': 5251, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3270, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.16502, 'cost': 0.16502}"
-  ],
+  "llm_errors": [],
   "llm_used": {
    "base_url": "https://api.proxyapi.ru/v1",
    "model": "deepseek/deepseek-v4-flash"
   },
-  "llm_avg_sec": 11.0,
+  "llm_avg_sec": 4.7,
   "llm_usage_sample": {
-   "prompt_tokens": 2251,
-   "completion_tokens": 3000,
-   "total_tokens": 5251,
+   "prompt_tokens": 2199,
+   "completion_tokens": 730,
+   "total_tokens": 2929,
    "prompt_tokens_details": {
     "cached_tokens": 0,
     "cache_write_tokens": 0,
@@ -36,16 +34,32 @@
     "video_tokens": 0
    },
    "completion_tokens_details": {
-    "reasoning_tokens": 3270,
+    "reasoning_tokens": 633,
     "image_tokens": 0,
     "audio_tokens": 0
    },
-   "cost_rub": 0.16502,
-   "cost": 0.16502
+   "cost_rub": 0.07318,
+   "cost": 0.07318
   },
-  "left_for_next_run": 1
+  "left_for_next_run": 0
  },
  "vacancies": [
+  {
+   "id": "hirehi:342316",
+   "source": "hirehi",
+   "title": "test architect (manual)",
+   "company": "Kainos",
+   "salary": "",
+   "grade": "Lead",
+   "format": "офис",
+   "city": "",
+   "score": 2,
+   "match": "manual testing, mentorship, cloud experience",
+   "gaps": "senior/lead level required, office format, strategic test architecture",
+   "url": "https://hirehi.ru/qa/test-architect-manual-342316",
+   "published": null,
+   "found": "2026-12-06T02:10:11+00:00"
+  },
   {
    "id": "tg:qajoboffer/2292",
    "source": "TG @qajoboffer",
@@ -16029,22 +16043,6 @@
    "url": "https://hh.ru/vacancy/139366315",
    "published": "2026-11-11T13:41:49.649000+03:00",
    "found": "2026-11-11T13:49:00+00:00"
-  },
-  {
-   "id": "hh:139364564",
-   "source": "hh.ru",
-   "title": "Middle Fullstack тестировщик (Сбер КПК КИБ)",
-   "company": "ИЦ АЙ-ТЕКО",
-   "salary": "",
-   "grade": "Middle",
-   "format": "удалёнка",
-   "city": "",
-   "score": 7,
-   "match": "удалёнка, Middle, API, микросервисы, SQL, Docker, CI/CD",
-   "gaps": "возможно автоматизация, не e-commerce",
-   "url": "https://hh.ru/vacancy/139364564",
-   "published": "2026-11-11T13:20:49.903000+03:00",
-   "found": "2026-11-11T13:49:01+00:00"
   }
  ]
 }
