@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T20:04:14+00:00",
+ "updated": "2026-12-07T02:21:01+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
-   "hh.ru": 93,
+   "hh.ru": 92,
    "TG @jobforqa": 19,
    "TG @qajoboffer": 19,
    "TG @qajobsoffers": 20,
@@ -14,19 +14,21 @@
   "errors": [],
   "llm_key_set": true,
   "resume_set": true,
-  "scored": 6,
-  "llm_failed": 0,
+  "scored": 2,
+  "llm_failed": 1,
   "sent": 1,
-  "llm_errors": [],
+  "llm_errors": [
+   "пустой ответ: finish=length usage={'prompt_tokens': 2152, 'completion_tokens': 3000, 'total_tokens': 5152, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3203, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.16304, 'cost': 0.16304}"
+  ],
   "llm_used": {
    "base_url": "https://api.proxyapi.ru/v1",
    "model": "deepseek/deepseek-v4-flash"
   },
-  "llm_avg_sec": 9.8,
+  "llm_avg_sec": 10.1,
   "llm_usage_sample": {
-   "prompt_tokens": 1516,
-   "completion_tokens": 2132,
-   "total_tokens": 3648,
+   "prompt_tokens": 2152,
+   "completion_tokens": 3000,
+   "total_tokens": 5152,
    "prompt_tokens_details": {
     "cached_tokens": 0,
     "cache_write_tokens": 0,
@@ -34,16 +36,48 @@
     "video_tokens": 0
    },
    "completion_tokens_details": {
-    "reasoning_tokens": 2175,
+    "reasoning_tokens": 3203,
     "image_tokens": 0,
     "audio_tokens": 0
    },
-   "cost_rub": 0.1156,
-   "cost": 0.1156
+   "cost_rub": 0.16304,
+   "cost": 0.16304
   },
-  "left_for_next_run": 0
+  "left_for_next_run": 1
  },
  "vacancies": [
+  {
+   "id": "hirehi:344347",
+   "source": "hirehi",
+   "title": "qa engineer (manual) in digital banking",
+   "company": "Andersen",
+   "salary": "",
+   "grade": "senior",
+   "format": "удалёнка",
+   "city": "",
+   "score": 8,
+   "match": "manual testing, API, SQL, web/mobile, remote, Kibana, Jira",
+   "gaps": "banking domain, senior level",
+   "url": "https://hirehi.ru/qa/qa-engineer-manual-in-digital-banking-344347",
+   "published": null,
+   "found": "2026-12-07T02:20:59+00:00"
+  },
+  {
+   "id": "hirehi:344238",
+   "source": "hirehi",
+   "title": "Test Manager (manual) in SAP",
+   "company": "ERGO Technology & Services",
+   "salary": "не указана",
+   "grade": "Lead",
+   "format": "гибрид",
+   "city": "Варшава",
+   "score": 1,
+   "match": "manual testing, SQL, test documentation, Agile",
+   "gaps": "SAP, test management, leadership, Warsaw relocation",
+   "url": "https://hirehi.ru/qa/test-manager-manual-in-sap-344238",
+   "published": null,
+   "found": "2026-12-07T02:21:01+00:00"
+  },
   {
    "id": "hh:140186284",
    "source": "hh.ru",
@@ -16011,38 +16045,6 @@
    "url": "https://hirehi.ru/qa/qa-manual-227945",
    "published": null,
    "found": "2026-11-11T21:48:59+00:00"
-  },
-  {
-   "id": "hirehi:227865",
-   "source": "hirehi",
-   "title": "QA-инженер (manual) в геймдеве",
-   "company": "PatternMasters",
-   "salary": "не указана",
-   "grade": "Middle",
-   "format": "удалёнка",
-   "city": "",
-   "score": 8,
-   "match": "manual QA, тест-дизайн, клиент-сервер, баг-трекинг, тестовая документация, мобильные игры",
-   "gaps": "геймдев, частичная занятость, проектная работа",
-   "url": "https://hirehi.ru/qa/qa-inzhener-manual-v-geimdeve-227865",
-   "published": null,
-   "found": "2026-11-11T21:49:00+00:00"
-  },
-  {
-   "id": "hirehi:227715",
-   "source": "hirehi",
-   "title": "тестировщик (manual) веб-продукта",
-   "company": "КРАФТТЕК",
-   "salary": "~ 105 000 ₽",
-   "grade": "middle",
-   "format": "офис",
-   "city": "Санкт-Петербург",
-   "score": 3,
-   "match": "ручное тестирование, API, SQL, Postman, Swagger, DevTools, Git, регресс, анализ требований",
-   "gaps": "зарплата ниже 120 000, только офис, нет удалёнки",
-   "url": "https://hirehi.ru/qa/testirovshchik-manual-veb-produkta-227715",
-   "published": null,
-   "found": "2026-11-11T21:49:02+00:00"
   }
  ]
 }
