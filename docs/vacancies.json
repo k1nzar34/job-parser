@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:57:15+00:00",
+ "updated": "2026-12-16T05:43:00+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
@@ -14,41 +14,19 @@
   "errors": [],
   "llm_key_set": true,
   "resume_set": true,
-  "scored": 42,
-  "llm_failed": 10,
-  "sent": 11,
+  "scored": 0,
+  "llm_failed": 3,
+  "sent": 0,
   "llm_errors": [
-   "пустой ответ: finish=length usage={'prompt_tokens': 2713, 'completion_tokens': 3000, 'total_tokens': 5713, 'prompt_tokens_details': {'cached_tokens': 1280, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3000, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.15378, 'cost': 0.15378}",
-   "JSONDecodeError: Unterminated string starting at: line 6 column 12 (char 87)",
-   "JSONDecodeError: Unterminated string starting at: line 1 column 181 (char 180)",
-   "пустой ответ: finish=length usage={'prompt_tokens': 2300, 'completion_tokens': 3000, 'total_tokens': 5300, 'prompt_tokens_details': {'cached_tokens': 1280, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3000, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.14552, 'cost': 0.14552}",
-   "пустой ответ: finish=length usage={'prompt_tokens': 2427, 'completion_tokens': 3000, 'total_tokens': 5427, 'prompt_tokens_details': {'cached_tokens': 1280, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3000, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.14806, 'cost': 0.14806}",
-   "пустой ответ: finish=length usage={'prompt_tokens': 2642, 'completion_tokens': 3000, 'total_tokens': 5642, 'prompt_tokens_details': {'cached_tokens': 1280, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 3000, 'image_tokens': 0, 'audio_tokens': 0}, 'cost_rub': 0.15236, 'cost': 0.15236}"
+   "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
+   "deepseek-v4-flash @ https://api.proxyapi.ru/deepseek/v1: HTTP 404 {\"detail\":\"Not Found\"}",
+   "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
+   "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
+   "deepseek-v4-flash @ https://api.proxyapi.ru/deepseek: HTTP 404 {\"detail\":\"Not Found\"}",
+   "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}"
   ],
-  "llm_used": {
-   "base_url": "https://api.proxyapi.ru/v1",
-   "model": "deepseek/deepseek-v4-flash"
-  },
-  "llm_avg_sec": 13.6,
-  "llm_usage_sample": {
-   "prompt_tokens": 2277,
-   "completion_tokens": 1255,
-   "total_tokens": 3532,
-   "prompt_tokens_details": {
-    "cached_tokens": 0,
-    "cache_write_tokens": 0,
-    "audio_tokens": 0,
-    "video_tokens": 0
-   },
-   "completion_tokens_details": {
-    "reasoning_tokens": 1132,
-    "image_tokens": 0,
-    "audio_tokens": 0
-   },
-   "cost_rub": 0.09574,
-   "cost": 0.09574
-  },
-  "left_for_next_run": 10
+  "llm_used": null,
+  "left_for_next_run": 30
  },
  "vacancies": [
   {
