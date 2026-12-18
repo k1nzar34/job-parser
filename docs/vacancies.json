@@ -1,9 +1,8 @@
 {
- "updated": "2026-12-18T09:17:13+00:00",
+ "updated": "2026-12-18T17:30:47+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
-   "hh.ru": 100,
    "TG @jobforqa": 20,
    "TG @qajoboffer": 20,
    "TG @qajobsoffers": 20,
@@ -11,7 +10,9 @@
    "TG @remoteeverafter": 17,
    "hirehi": 102
   },
-  "errors": [],
+  "errors": [
+   "hh: 403 Client Error: Forbidden for url: https://hh.ru/search/vacancy?text=QA+OR+%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D1%89%D0%B8%D0%BA+OR+%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B"
+  ],
   "llm_key_set": true,
   "resume_set": true,
   "scored": 0,
@@ -19,14 +20,14 @@
   "sent": 0,
   "llm_errors": [
    "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
-   "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
+   "deepseek-v4-flash @ https://api.proxyapi.ru/deepseek: HTTP 404 {\"detail\":\"Not Found\"}",
    "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
    "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
    "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}",
    "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}"
   ],
   "llm_used": null,
-  "left_for_next_run": 52
+  "left_for_next_run": 39
  },
  "vacancies": [
   {
