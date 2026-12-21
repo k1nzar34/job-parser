@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:36:28+00:00",
+ "updated": "2026-12-21T22:26:31+00:00",
  "last_run": {
   "sources": {
    "Хабр Карьера": 100,
@@ -9,7 +9,7 @@
    "TG @qajobsoffers": 20,
    "TG @jobsearchgod": 19,
    "TG @remoteeverafter": 17,
-   "hirehi": 101
+   "hirehi": 102
   },
   "errors": [],
   "llm_key_set": true,
@@ -26,7 +26,7 @@
    "deepseek/deepseek-v4-flash-0731 @ https://api.proxyapi.ru/v1: HTTP 401 {\"detail\":\"API key expired\"}"
   ],
   "llm_used": null,
-  "left_for_next_run": 65
+  "left_for_next_run": 57
  },
  "vacancies": [
   {
